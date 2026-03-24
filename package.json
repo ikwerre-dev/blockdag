@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "prestart": "[ -f .prebuild ] \u0026\u0026 sh .prebuild || true",
     "dev": "next dev --turbopack",
-    "build": "prisma generate && next build",
+    "build": "prisma generate \u0026\u0026 next build",
     "start": "next start",
     "lint": "next lint",
     "prisma:generate": "prisma generate"
